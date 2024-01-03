@@ -19,6 +19,9 @@ Le programme est la demande de Mr Sébastien et sera conçu selon ses besoins, m
 
 ## Demandes fonctionnelles 
 * Interface simple en ligne de commande pour l'utilsation personelle du client
+1.  Argument obligatoire: le chemin du dossier à trier <br>
+2.  Arguments optionels permettants de choisir le format de la date
+
 * Interface graphique (gui) simple pour une utilisation plus convetionelle (pour les amis du client par exemple)
 1.  Sélection du dossier que l'utilisateur veut trier <br>
 2.  Bouton qui lance le tri du dossier <br>
