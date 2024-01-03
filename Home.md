@@ -8,7 +8,7 @@ pour pouvoir travailler plus. Il aimerai alors optimiser le processus de photogr
 Mr Sébastien à de nombreuses photos non organisées sur son disque, il passe bcp de temps à trier toutes ces photos par jour de photo. Il aimerai alors avoir un programme qui serait capable de faire cela. Càd un programme qui recupère la date de prise de vue d'une photo, si ce n'est pas déjà fait créer un dossier avec la date comme nom et déplace la photos dedans. Et cela pour toutes ces photos. 
 
 ## Objectif du client
-Mr Sébastien souhaite optimiser son travail pour pouvoir se concentrer sur d'autres étapes plus créatives et moins pénible de la photographie, en automatisant l'organisation de ses fichiers ce qui lui permet ainsi d'augmenter sa productivité.
+Mr Sébastien souhaite optimiser son travail pour pouvoir se concentrer sur d'autres étapes plus créatives et moins pénible de la photographie, en automatisant l'organisation de ses fichiers ce qui lui permetrais ainsi d'augmenter sa productivité.
 
 ## Intervenants 
 Client : Mr Sébastien.
