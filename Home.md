@@ -17,12 +17,12 @@ Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’info
 Le programme est la demande de Mr Sébastien et sera pensé pour ses besoins, mais il sera programmé corectement pour que quiconque puisse l'utiliser comme par exemple ses amis.
 
 ## Demandes fonctionnelles 
-- tri
-- vitesse
-- simplicité 
-- interface 
-- personalisation des noms de dossiers
-- traitement raw et classique 
+* Interface simple en ligne de commande pour l'utilsation personelle du client
+* Gui simple pour les amis du client
+* Rapidité et optimisation, si besoin utilisation de plusieurs coeurs du cpu.
+* Algorithme simple et facilement compréhensible  
+* Personalisation des noms de dossiers (choix du format de la date)
+* Support des formats classiques (jpg, mp4, txt, etc). Le plus important est le support des formats raw et donc l'extraction des métadonées afin de récupèrer la date de prise de vue de la photo. 
 
 ## Contraintes
 Mr Sébastien connais les bases de python et aimerais vérifier l'algorithme avant utilisation pour s'assurer qu'il n'y aura aucune perte de données. Le programme sera alors codé en python et fournis avec une documentation claire.
