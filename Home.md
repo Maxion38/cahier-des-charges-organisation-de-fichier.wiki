@@ -11,7 +11,7 @@ Mr Sébastien à de nombreuses photos non organisées sur son disque, il passe b
 Mr Sébastien souhaite optimiser son travail pour pouvoir se concentrer sur d'autres étapes plus créatives et moins pénible de la photographie, en automatisant l'organisation de ses fichiers ce qui lui permetrais ainsi d'augmenter sa productivité.
 
 ## Intervenants 
-Client : Mr Sébastien.
+Client : Mr Sébastien.<br>
 Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’informatique.
 
 ## Utilisateurs 
