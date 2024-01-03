@@ -20,8 +20,8 @@ Le programme est la demande de Mr Sébastien et sera conçu selon ses besoins, m
 ## Demandes fonctionnelles 
 * Interface simple en ligne de commande pour l'utilsation personelle du client
 * Interface graphique (gui) simple pour une utilisation plus convetionelle (pour les amis du client par exemple)
-- Sélection du dossier que l'utilisateur veut trier <br>
-- Bouton qui lance le tri du dossier <br>
+1.  Sélection du dossier que l'utilisateur veut trier <br>
+2.  Bouton qui lance le tri du dossier <br>
 * Rapidité et optimisation, si besoin utilisation de plusieurs coeurs du cpu.
 * Algorithme simple et facilement compréhensible  
 * Personalisation des noms de dossiers (choix du format de la date)
