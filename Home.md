@@ -15,7 +15,7 @@ Client : Mr Sébastien.<br>
 Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’informatique est resonsable de la conception et du développement du projet.
 
 ## Utilisateurs 
-Le programme est la demande de Mr Sébastien et sera pensé pour ses besoins, mais il sera programmé correctement pour que quiconque puisse l'utiliser comme par exemple ses amis. Le programme est initialement codé pour windows. Une compatibilité avec d'autres systèmes d'exploitations classiques est préfèré mais n'est pas nécessaire.
+Le programme est la demande de Mr Sébastien et sera conçu selon ses besoins, mais il sera programmé correctement pour pouvoir être utilisé par ses amis. Le programme est initialement codé pour windows et une compatibilité avec d'autres systèmes d'exploitations classiques est préfèré mais n'est pas nécessaire.
 
 ## Demandes fonctionnelles 
 * Interface simple en ligne de commande pour l'utilsation personelle du client
