@@ -24,7 +24,7 @@ Le programme est la demande de Mr Sébastien et sera conçu selon ses besoins, m
 * Algorithme simple et facilement compréhensible  
 * Personalisation des noms de dossiers (choix du format de la date)
 * Support des formats classiques (jpg, mp4, txt, etc). Le plus important est le support des formats raw (cr2, cr3, tiff, dng, etc) et donc l'extraction des métadonées afin de récupèrer la date de prise de vue de la photo. 
-* En cas d'erreur par exemple lorsqu'une photo ne peut pas être déplacée pour une raison ou l'autre, elle restera intouchée et le programme continuera de tourner. Si il y a une erreur de paramètre par exemple, le programme plentera avec un message d'erreur cohérent.
+* En cas d'erreur par exemple lorsqu'une photo ne peut pas être déplacée pour une raison ou l'autre, elle restera intouchée et le programme continuera de tourner. Si il y a une erreur de paramètre par exemple, le programme plantera avec un message d'erreur cohérent.
 
 ## Contraintes
 Mr Sébastien connais les bases de python et aimerais vérifier l'algorithme avant utilisation pour s'assurer qu'il n'y aura aucune perte de données. Le programme sera alors codé d'une manière très sécuritaire (programmation défensive), en python et sera fournis avec une documentation claire.
