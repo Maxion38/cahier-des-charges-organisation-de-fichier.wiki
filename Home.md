@@ -12,10 +12,10 @@ Mr Sébastien souhaite optimiser son travail pour pouvoir se concentrer sur d'au
 
 ## Intervenants 
 Client : Mr Sébastien.<br>
-Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’informatique.
+Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’informatique est resonsable de la conception et du développement du projet.
 
 ## Utilisateurs 
-Le programme est la demande de Mr Sébastien et sera pensé pour ses besoins, mais il sera programmé correctement pour que quiconque puisse l'utiliser comme par exemple ses amis.
+Le programme est la demande de Mr Sébastien et sera pensé pour ses besoins, mais il sera programmé correctement pour que quiconque puisse l'utiliser comme par exemple ses amis. Le programme est initialement codé pour windows.
 
 ## Demandes fonctionnelles 
 * Interface simple en ligne de commande pour l'utilsation personelle du client
@@ -24,12 +24,13 @@ Le programme est la demande de Mr Sébastien et sera pensé pour ses besoins, ma
 * Algorithme simple et facilement compréhensible  
 * Personalisation des noms de dossiers (choix du format de la date)
 * Support des formats classiques (jpg, mp4, txt, etc). Le plus important est le support des formats raw et donc l'extraction des métadonées afin de récupèrer la date de prise de vue de la photo. 
+* En cas d'erreur par exemple lorsqu'une photo ne peut pas être déplacée pour une raison ou l'autre, elle restera intouchée et le programme continuera de tourner. Si il y a une erreur de paramètre par exemple, le programme plentera avec un message d'erreur cohérent.
 
 ## Contraintes
-Mr Sébastien connais les bases de python et aimerais vérifier l'algorithme avant utilisation pour s'assurer qu'il n'y aura aucune perte de données. Le programme sera alors codé en python et fournis avec une documentation claire.
+Mr Sébastien connais les bases de python et aimerais vérifier l'algorithme avant utilisation pour s'assurer qu'il n'y aura aucune perte de données. Le programme sera alors codé d'une manière très sécuritaire (programmation défensive), en python et sera fournis avec une documentation claire.
 
 ## Budget
-Mr Sébastien vise un prix de 2000€ pour le programme complet en un mois avec un mvp après 2 semaines. Il est ouvert à la négociation.
+Mr Sébastien vise un prix de 2400€ pour le programme complet en un mois avec un mvp après 2 semaines. Ainsi qu'une maintenace pendant 3 mois d'utilisation. Il est ouvert à la négociation.
 
 ## Planification 
-Mr Sébastien estime que un mois pour la réalisation complète du programme est légitime et souhaiterais une démonstration d'un mpv après 2 semaines de travail. Sur bases de cela il fera des feedback qui devrons être pris en compte pour la suite. Une nouvelle instance serait préférée au bout de 3 semaines afin de faire de potentiels derniers feedbacks et la remise du programme complet se fera au bout de 4 semaines.
+Mr Sébastien estime que un mois pour la réalisation complète du programme est légitime et souhaiterais une démonstration d'un mpv après 2 semaines de travail. Sur bases de cela il fera des feedback qui devrons être pris en compte pour la suite. Une nouvelle instance serait préférée au bout de 3 semaines afin de faire de potentiels derniers feedbacks et la remise du programme complet se fera au bout de 4 semaines. Mr Sébastien souhaite faire des réunions de type visio tous les 3 jours. La réalisation du projet est préfèrée à distance.
